@@ -1,0 +1,18 @@
+# Data, models, binaries, and large/generated artifacts
+*.parquet
+!reference/combined_flares_2014_2016.parquet
+*.joblib
+*.npy
+*.exe
+
+# Environments and raw/intermediate data directories
+solar_env/
+HMI_Data/
+raw_*/
+tasks/
+checkpoints/
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
