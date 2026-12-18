@@ -1,0 +1,1 @@
+TUNED XGBOOST (nthread=4, n_jobs=4, 20 trials, 513.35s): AP=0.4346, params={'n_estimators': 370, 'max_depth': 2, 'learning_rate': 0.01556726224744332, 'subsample': 0.9187637693286231, 'colsample_bytree': 0.5808793235739047, 'min_child_weight': 12, 'reg_lambda': 1.263908510681125, 'gamma': 1.1579388093603988}

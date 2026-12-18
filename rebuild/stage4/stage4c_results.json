@@ -1,0 +1,132 @@
+{
+  "source": "c:\\Users\\uav18\\Desktop\\viki\\ML Course\\rebuild\\stage4\\stage4b_results.json",
+  "n_boot": 2000,
+  "seed": 0,
+  "all_negatives_n_harps": 29,
+  "paired_auc_diffs": {
+    "xgboost_minus_USFLUX": {
+      "point_mean_diff": 0.10001004029608414,
+      "boot_mean_diff": 0.09973821911987846,
+      "ci95": [
+        0.02515560763972217,
+        0.18179337761519446
+      ],
+      "excludes_zero": true,
+      "n_wins": 18,
+      "n_harps": 29
+    },
+    "brf_minus_USFLUX": {
+      "point_mean_diff": 0.079265395173605,
+      "boot_mean_diff": 0.07881799176137103,
+      "ci95": [
+        -0.009942836123603253,
+        0.16794330418759218
+      ],
+      "excludes_zero": false,
+      "n_wins": 20,
+      "n_harps": 29
+    },
+    "xgb_no_lat_minus_USFLUX": {
+      "point_mean_diff": 0.10402818875207101,
+      "boot_mean_diff": 0.10369741293834371,
+      "ci95": [
+        0.029189123440809154,
+        0.18534147131974912
+      ],
+      "excludes_zero": true,
+      "n_wins": 19,
+      "n_harps": 29
+    },
+    "xgboost_minus_logreg": {
+      "point_mean_diff": 0.06777001875373996,
+      "boot_mean_diff": 0.06734904433973464,
+      "ci95": [
+        -0.00040211358351481964,
+        0.14206213831320988
+      ],
+      "excludes_zero": false,
+      "n_wins": 17,
+      "n_harps": 29
+    },
+    "brf_minus_logreg": {
+      "point_mean_diff": 0.047025373631260844,
+      "boot_mean_diff": 0.046428816981227215,
+      "ci95": [
+        -0.032905143597997316,
+        0.12851333892211142
+      ],
+      "excludes_zero": false,
+      "n_wins": 18,
+      "n_harps": 29
+    }
+  },
+  "first_flare_clean": {
+    "n_eligible_harps": 20,
+    "dropped_predictor": {
+      "name": "hours_since_first",
+      "reason": "Degenerate by construction (AUC=1.000 on all 20 HARPs because every negative row T_REC < first_pos - 24h strictly precedes every positive row)."
+    },
+    "summary": {
+      "xgboost": {
+        "mean": 0.7507059684097316,
+        "median": 0.9171461354421595,
+        "share_gt_0_7": 0.7,
+        "count_gt_0_7": 14,
+        "mean_boot_ci95": [
+          0.6026998230138286,
+          0.878519731206353
+        ]
+      },
+      "brf": {
+        "mean": 0.7660629367541334,
+        "median": 0.948278409214977,
+        "share_gt_0_7": 0.7,
+        "count_gt_0_7": 14,
+        "mean_boot_ci95": [
+          0.6223775978098834,
+          0.8998330369327854
+        ]
+      },
+      "logreg_usflux_rvalue": {
+        "mean": 0.7671333576160956,
+        "median": 0.9615322554908102,
+        "share_gt_0_7": 0.7,
+        "count_gt_0_7": 14,
+        "mean_boot_ci95": [
+          0.6281144882807317,
+          0.898748612048172
+        ]
+      },
+      "xgb_no_lat": {
+        "mean": 0.7449716718960726,
+        "median": 0.9040439217713945,
+        "share_gt_0_7": 0.7,
+        "count_gt_0_7": 14,
+        "mean_boot_ci95": [
+          0.5976844631776315,
+          0.875812186085579
+        ]
+      },
+      "USFLUX": {
+        "mean": 0.7541379345567638,
+        "median": 0.934201207778691,
+        "share_gt_0_7": 0.65,
+        "count_gt_0_7": 13,
+        "mean_boot_ci95": [
+          0.6215522360083798,
+          0.8782833434397798
+        ]
+      },
+      "prior_mx_flares": {
+        "mean": 0.6711126479736931,
+        "median": 0.6492842535787321,
+        "share_gt_0_7": 0.45,
+        "count_gt_0_7": 9,
+        "mean_boot_ci95": [
+          0.6107058812442162,
+          0.7337361636779514
+        ]
+      }
+    }
+  }
+}

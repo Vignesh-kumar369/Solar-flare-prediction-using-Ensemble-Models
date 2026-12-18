@@ -1,6 +1,7 @@
 # Data, models, binaries, and large/generated artifacts
 *.parquet
-!reference/combined_flares_2014_2016.parquet
+!rebuild/reference/combined_flares_2014_2016.parquet
+!verification/*.parquet
 *.joblib
 *.npy
 *.exe
@@ -9,7 +10,6 @@
 solar_env/
 HMI_Data/
 raw_*/
-tasks/
 checkpoints/
 
 # Python / Jupyter caches

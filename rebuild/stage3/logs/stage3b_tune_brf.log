@@ -1,0 +1,1 @@
+TUNED BRF (n_jobs=8, 20 trials, 740.17s): AP=0.4205, params={'n_estimators': 240, 'max_depth': 4, 'min_samples_leaf': 35, 'max_features': 'sqrt'}

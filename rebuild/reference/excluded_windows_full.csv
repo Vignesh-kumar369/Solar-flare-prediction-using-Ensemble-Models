@@ -1,0 +1,3 @@
+window_id,start_utc,end_utc,kind,reason,sharp_rows_affected,positive_rows_in_window
+jsoc_noaa_map_blackout_full,2014-08-15 10:59:26,2014-09-24 16:59:24,unmapped_jsoc_noaa_ar,100% JSOC NOAA-AR mapping blackout on full data (0 mapped HARPs; ARs 12146-12171 unmapped),62002,0
+jsoc_noaa_map_blackout_tail,2014-09-24 16:59:25,2014-10-02 23:59:59,partial_unmapped_jsoc_noaa_ar,"Partial blackout tail: ARs 12177+ mapped, while flare-producing ARs 12172 & 12173 remain unmapped (4 M-flares incl M7.3)",15616,0
